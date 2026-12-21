@@ -1,0 +1,78 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "batches": 100,
+  "observations": 113935,
+  "features": 6,
+  "repetitions": 3,
+  "scope": "in-process pure-function microbenchmarks; no Streamlit UI or cache timing",
+  "results": {
+    "source_csv_read": {
+      "median_seconds": 0.232377,
+      "trials_seconds": [
+        0.462697,
+        0.232377,
+        0.172669
+      ]
+    },
+    "reconstruction": {
+      "median_seconds": 0.286718,
+      "trials_seconds": [
+        0.286718,
+        0.316755,
+        0.272791
+      ]
+    },
+    "kpi_calculation": {
+      "median_seconds": 0.310031,
+      "trials_seconds": [
+        0.310031,
+        0.300406,
+        0.351424
+      ]
+    },
+    "matrix_preparation": {
+      "median_seconds": 0.005175,
+      "trials_seconds": [
+        0.006948,
+        0.005175,
+        0.00514
+      ]
+    },
+    "pca": {
+      "median_seconds": 0.000386,
+      "trials_seconds": [
+        0.000643,
+        0.000328,
+        0.000386
+      ]
+    },
+    "all_100_nearest_queries": {
+      "median_seconds": 0.119691,
+      "trials_seconds": [
+        0.11224,
+        0.119691,
+        0.12281
+      ]
+    },
+    "ward_hierarchy": {
+      "median_seconds": 0.002289,
+      "trials_seconds": [
+        0.003302,
+        0.002289,
+        0.002145
+      ]
+    },
+    "clustering_figures": {
+      "median_seconds": 0.031703,
+      "trials_seconds": [
+        0.15317,
+        0.031703,
+        0.028361
+      ]
+    }
+  }
+}

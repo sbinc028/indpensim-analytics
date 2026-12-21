@@ -1,0 +1,12 @@
+{
+  "observations": 113935,
+  "batches": 100,
+  "source_columns_preserved": true,
+  "source_rows_traceable": true,
+  "source_sha256": {
+    "batches.csv": "1888420947730d166604453bb206275065fd07476e4fb8a61388dae4c1bcea7a",
+    "statistics.csv": "98325595f0cdd2d6ee06bff69d293aed738e6614c2d508d862138cc03f43011b"
+  },
+  "parquet_written": false,
+  "reason": "pyarrow not installed in build environment"
+}

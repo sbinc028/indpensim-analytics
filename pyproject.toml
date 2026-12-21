@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indpensim-analytics"
+version = "1.0.0rc1"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.0", "numpy>=1.26", "scipy>=1.11", "pyarrow>=14", "duckdb>=1.0", "streamlit>=1.55", "plotly>=5.20"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

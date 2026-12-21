@@ -1,0 +1,379 @@
+{
+  "inventory": {
+    "batches_rows": 113935,
+    "batches_columns": 37,
+    "statistics_rows": 100,
+    "statistics_columns": [
+      "Batch ref",
+      "Penicllin_harvested_during_batch(kg)",
+      "Penicllin_harvested_end_of_batch (kg)",
+      "Penicllin_yield_total (kg)",
+      "Fault ref(0-NoFault 1-Fault)"
+    ],
+    "reconstructed_batches": 100,
+    "time_resets": 99,
+    "sampling_interval_hours": 0.2,
+    "missing_by_column": {
+      "PAA concentration offline(PAA_offline:PAA (g L^{-1}))": 111873,
+      "NH_3 concentration off-line(NH3_offline:NH3 (g L^{-1}))": 111873,
+      "Offline Penicillin concentration(P_offline:P(g L^{-1}))": 111873,
+      "Offline Biomass concentratio(X_offline:X(g L^{-1}))": 111873,
+      "Viscosity(Viscosity_offline:centPoise)": 111873
+    },
+    "data_types": {
+      "Time (h)": "float64",
+      "Aeration rate(Fg:L/h)": "int64",
+      "Agitator RPM(RPM:RPM)": "int64",
+      "Sugar feed rate(Fs:L/h)": "int64",
+      "Acid flow rate(Fa:L/h)": "float64",
+      "Base flow rate(Fb:L/h)": "float64",
+      "Heating/cooling water flow rate(Fc:L/h)": "float64",
+      "Heating water flow rate(Fh:L/h)": "float64",
+      "Water for injection/dilution(Fw:L/h)": "int64",
+      "Air head pressure(pressure:bar)": "float64",
+      "Dumped broth flow(Fremoved:L/h)": "int64",
+      "Substrate concentration(S:g/L)": "float64",
+      "Dissolved oxygen concentration(DO2:mg/L)": "float64",
+      "Penicillin concentration(P:g/L)": "float64",
+      "Vessel Volume(V:L)": "int64",
+      "Vessel Weight(Wt:Kg)": "float64",
+      "pH(pH:pH)": "float64",
+      "Temperature(T:K)": "float64",
+      "Generated heat(Q:kJ)": "float64",
+      "carbon dioxide percent in off-gas(CO2outgas:%)": "float64",
+      "PAA flow(Fpaa:PAA flow (L/h))": "float64",
+      "PAA concentration offline(PAA_offline:PAA (g L^{-1}))": "float64",
+      "Oil flow(Foil:L/hr)": "int64",
+      "NH_3 concentration off-line(NH3_offline:NH3 (g L^{-1}))": "float64",
+      "Oxygen Uptake Rate(OUR:(g min^{-1}))": "float64",
+      "Oxygen in percent in off-gas(O2:O2  (%))": "float64",
+      "Offline Penicillin concentration(P_offline:P(g L^{-1}))": "float64",
+      "Offline Biomass concentratio(X_offline:X(g L^{-1}))": "float64",
+      "Carbon evolution rate(CER:g/h)": "float64",
+      "Ammonia shots(NH3_shots:kgs)": "int64",
+      "Viscosity(Viscosity_offline:centPoise)": "float64",
+      "Fault reference(Fault_ref:Fault ref)": "int64",
+      "0 - Recipe driven 1 - Operator controlled(Control_ref:Control ref)": "int64",
+      "1- No Raman spec": "int64",
+      "Batch reference(Batch_ref:Batch ref)": "int64",
+      "Batch ID": "float64",
+      "Fault flag": "float64"
+    },
+    "columns": [
+      "Time (h)",
+      "Aeration rate(Fg:L/h)",
+      "Agitator RPM(RPM:RPM)",
+      "Sugar feed rate(Fs:L/h)",
+      "Acid flow rate(Fa:L/h)",
+      "Base flow rate(Fb:L/h)",
+      "Heating/cooling water flow rate(Fc:L/h)",
+      "Heating water flow rate(Fh:L/h)",
+      "Water for injection/dilution(Fw:L/h)",
+      "Air head pressure(pressure:bar)",
+      "Dumped broth flow(Fremoved:L/h)",
+      "Substrate concentration(S:g/L)",
+      "Dissolved oxygen concentration(DO2:mg/L)",
+      "Penicillin concentration(P:g/L)",
+      "Vessel Volume(V:L)",
+      "Vessel Weight(Wt:Kg)",
+      "pH(pH:pH)",
+      "Temperature(T:K)",
+      "Generated heat(Q:kJ)",
+      "carbon dioxide percent in off-gas(CO2outgas:%)",
+      "PAA flow(Fpaa:PAA flow (L/h))",
+      "PAA concentration offline(PAA_offline:PAA (g L^{-1}))",
+      "Oil flow(Foil:L/hr)",
+      "NH_3 concentration off-line(NH3_offline:NH3 (g L^{-1}))",
+      "Oxygen Uptake Rate(OUR:(g min^{-1}))",
+      "Oxygen in percent in off-gas(O2:O2  (%))",
+      "Offline Penicillin concentration(P_offline:P(g L^{-1}))",
+      "Offline Biomass concentratio(X_offline:X(g L^{-1}))",
+      "Carbon evolution rate(CER:g/h)",
+      "Ammonia shots(NH3_shots:kgs)",
+      "Viscosity(Viscosity_offline:centPoise)",
+      "Fault reference(Fault_ref:Fault ref)",
+      "0 - Recipe driven 1 - Operator controlled(Control_ref:Control ref)",
+      "1- No Raman spec",
+      "Batch reference(Batch_ref:Batch ref)",
+      "Batch ID",
+      "Fault flag"
+    ],
+    "source_row_duplicates": 0,
+    "batch_sizes": {
+      "min": 835,
+      "max": 1450
+    },
+    "numeric_ranges": {
+      "Time (h)": {
+        "min": 0.2,
+        "max": 290.0
+      },
+      "Aeration rate(Fg:L/h)": {
+        "min": 20.0,
+        "max": 75.0
+      },
+      "Agitator RPM(RPM:RPM)": {
+        "min": 100.0,
+        "max": 100.0
+      },
+      "Sugar feed rate(Fs:L/h)": {
+        "min": 2.0,
+        "max": 150.0
+      },
+      "Acid flow rate(Fa:L/h)": {
+        "min": 0.0,
+        "max": 12.996
+      },
+      "Base flow rate(Fb:L/h)": {
+        "min": 0.0,
+        "max": 225.0
+      },
+      "Heating/cooling water flow rate(Fc:L/h)": {
+        "min": 0.0001,
+        "max": 1500.0
+      },
+      "Heating water flow rate(Fh:L/h)": {
+        "min": 0.0001,
+        "max": 1500.0
+      },
+      "Water for injection/dilution(Fw:L/h)": {
+        "min": 0.0,
+        "max": 500.0
+      },
+      "Air head pressure(pressure:bar)": {
+        "min": 0.6,
+        "max": 1.1
+      },
+      "Dumped broth flow(Fremoved:L/h)": {
+        "min": -4000.0,
+        "max": 0.0
+      },
+      "Substrate concentration(S:g/L)": {
+        "min": 6.0477e-06,
+        "max": 115.27
+      },
+      "Dissolved oxygen concentration(DO2:mg/L)": {
+        "min": 1.0,
+        "max": 16.508
+      },
+      "Penicillin concentration(P:g/L)": {
+        "min": 3.6947e-26,
+        "max": 36.183
+      },
+      "Vessel Volume(V:L)": {
+        "min": 56549.0,
+        "max": 95716.0
+      },
+      "Vessel Weight(Wt:Kg)": {
+        "min": 60395.0,
+        "max": 107010.0
+      },
+      "pH(pH:pH)": {
+        "min": 5.3957,
+        "max": 6.7664
+      },
+      "Temperature(T:K)": {
+        "min": 296.84,
+        "max": 302.18
+      },
+      "Generated heat(Q:kJ)": {
+        "min": 1e-06,
+        "max": 1712.9
+      },
+      "carbon dioxide percent in off-gas(CO2outgas:%)": {
+        "min": 0.075425,
+        "max": 7.1214
+      },
+      "PAA flow(Fpaa:PAA flow (L/h))": {
+        "min": 0.0,
+        "max": 15.0
+      },
+      "PAA concentration offline(PAA_offline:PAA (g L^{-1}))": {
+        "min": 393.1,
+        "max": 11524.0
+      },
+      "Oil flow(Foil:L/hr)": {
+        "min": 22.0,
+        "max": 35.0
+      },
+      "NH_3 concentration off-line(NH3_offline:NH3 (g L^{-1}))": {
+        "min": 1391.6,
+        "max": 5170.0
+      },
+      "Oxygen Uptake Rate(OUR:(g min^{-1}))": {
+        "min": -1.242,
+        "max": 6.7611
+      },
+      "Oxygen in percent in off-gas(O2:O2  (%))": {
+        "min": 0.1295,
+        "max": 0.22751
+      },
+      "Offline Penicillin concentration(P_offline:P(g L^{-1}))": {
+        "min": 3.6947e-26,
+        "max": 36.18
+      },
+      "Offline Biomass concentratio(X_offline:X(g L^{-1}))": {
+        "min": 0.39381,
+        "max": 27.882
+      },
+      "Carbon evolution rate(CER:g/h)": {
+        "min": 0.028685,
+        "max": 2.0488
+      },
+      "Ammonia shots(NH3_shots:kgs)": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Viscosity(Viscosity_offline:centPoise)": {
+        "min": 4.0753,
+        "max": 117.93
+      },
+      "Fault reference(Fault_ref:Fault ref)": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "0 - Recipe driven 1 - Operator controlled(Control_ref:Control ref)": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "1- No Raman spec": {
+        "min": 1.0,
+        "max": 2.0
+      },
+      "Batch reference(Batch_ref:Batch ref)": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Batch ID": {
+        "min": 0.0,
+        "max": 194630.0
+      },
+      "Fault flag": {
+        "min": 0.0,
+        "max": 195340.0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "batches_nonempty",
+      "status": "PASS",
+      "detail": "113935 rows"
+    },
+    {
+      "check": "batches_unique_columns",
+      "status": "PASS",
+      "detail": "37 columns"
+    },
+    {
+      "check": "statistics_nonempty",
+      "status": "PASS",
+      "detail": "100 rows"
+    },
+    {
+      "check": "statistics_unique_columns",
+      "status": "PASS",
+      "detail": "5 columns"
+    },
+    {
+      "check": "required_columns",
+      "status": "PASS",
+      "detail": "missing batches=[], stats=[]"
+    },
+    {
+      "check": "elapsed_time_increasing",
+      "status": "PASS",
+      "detail": "Strict increase within batches"
+    },
+    {
+      "check": "sampling_0p2_h",
+      "status": "PASS",
+      "detail": "0.2h steps: 113835/113835"
+    },
+    {
+      "check": "batch_starts",
+      "status": "PASS",
+      "detail": "start times range 0.2\u20130.2 h"
+    },
+    {
+      "check": "batch_stats_alignment",
+      "status": "PASS",
+      "detail": "100 reconstructed, 100 unique statistics IDs"
+    },
+    {
+      "check": "duplicate_source_rows",
+      "status": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "duplicate_batch_time",
+      "status": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "sparse_offline_measurements",
+      "status": "WARNING",
+      "detail": "PAA concentration offline(PAA_offline:PAA (g L^{-1})): 2062 observed; NH_3 concentration off-line(NH3_offline:NH3 (g L^{-1})): 2062 observed; Offline Penicillin concentration(P_offline:P(g L^{-1})): 2062 observed; Offline Biomass concentratio(X_offline:X(g L^{-1})): 2062 observed; Viscosity(Viscosity_offline:centPoise): 2062 observed"
+    },
+    {
+      "check": "missing_nonoffline",
+      "status": "PASS",
+      "detail": "0 missing values in other columns"
+    },
+    {
+      "check": "infinite_values",
+      "status": "PASS",
+      "detail": "0 infinities"
+    },
+    {
+      "check": "statistics_fault_binary",
+      "status": "PASS",
+      "detail": "counts={0: 90, 1: 10}"
+    },
+    {
+      "check": "fault_reference_consistency",
+      "status": "PASS",
+      "detail": "1256 flagged observations; row flag is not batch label"
+    },
+    {
+      "check": "Batch ID_semantic_validity",
+      "status": "WARNING",
+      "detail": "47361 unique values; identity/flag meaning unverified"
+    },
+    {
+      "check": "Fault flag_semantic_validity",
+      "status": "WARNING",
+      "detail": "47831 unique values; identity/flag meaning unverified"
+    },
+    {
+      "check": "negative_readings",
+      "status": "WARNING",
+      "detail": "{'Dumped broth flow(Fremoved:L/h)': 6110, 'Oxygen Uptake Rate(OUR:(g min^{-1}))': 1038}"
+    },
+    {
+      "check": "harvest_arithmetic",
+      "status": "WARNING",
+      "detail": "42 discrepancies; maximum 100 reported units"
+    },
+    {
+      "check": "harvest_unit_verification",
+      "status": "UNVERIFIED",
+      "detail": "Reported kg magnitudes require upstream provenance; no conversions applied"
+    },
+    {
+      "check": "source_semantics",
+      "status": "UNVERIFIED",
+      "detail": "Third-party CSV column mapping and provenance must be verified against original data"
+    }
+  ],
+  "counts": {
+    "PASS": 15,
+    "WARNING": 5,
+    "FAIL": 0,
+    "UNVERIFIED": 2
+  },
+  "files": {
+    "batches": "data/batches.csv",
+    "statistics": "data/statistics.csv"
+  }
+}
