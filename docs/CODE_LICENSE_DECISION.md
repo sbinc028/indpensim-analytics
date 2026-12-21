@@ -1,7 +1,5 @@
-# Proposed source license — approval required
+# Code license decision
 
-**Recommended:** MIT for the project's original Python source, tests, original documentation and authored UI elements, **subject to the rightful copyright holder's approval**. No license has been applied in the repository because the author/copyright owner and authorization to release it under MIT were not supplied. Public availability alone is not an open-source license.
+User confirmed this is a personal project including AI-assisted code, with no known employer-owned or copied third-party code. MIT applied to original project code. Copyright holder: Alessandro Montpetit, as confirmed by the user. MIT does not apply to externally sourced data or third-party libraries.
 
-The MIT grant must **not** be presented as covering IndPenSim datasets, third-party MATLAB simulator, the creator's notebook, or dependencies. Data from the original Mendeley record is CC BY 4.0 with attribution requirements; exact RC1 CSV lineage is not established. Imported Python dependencies (NumPy, Pandas, SciPy, DuckDB, PyArrow, Streamlit, Plotly, Pytest) retain their individual licenses and notices. No vendored third-party packages are included in the source ZIP. This is not a comprehensive audit of all transitive dependency license obligations.
-
-Before GitHub publication: copyright holder confirms rights and decides whether to adopt MIT; add a root `LICENSE` containing the standard MIT text with the actual copyright year/name, without inventing them. If permission is not available, select the correct alternative and document its scope. Verify any third-party snippets/images separately. References: https://choosealicense.com/licenses/mit/ and https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository .
+2026-12-21: User confirmed original personal/AI-assisted project ownership with no known copied/employer code. License applied to original project code only; copyright holder Alessandro Montpetit confirmed.

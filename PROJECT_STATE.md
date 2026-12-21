@@ -1,3 +1,15 @@
+# Portfolio publication update — 2026-12-21
+
+**Status: V1.0 portfolio release candidate; final public-visibility approval pending.** User confirmed personal/AI-assisted code ownership. MIT license added with copyright holder Alessandro Montpetit (confirm preferred copyright identifier). Six actual screenshots added. Windows owner-reported end-to-end preparation, ingestion and regression: **105 passed, 0 failed, 15 Pandas compatibility warnings**. Parquet source files SHA-256 match the pinned Hugging Face distribution; raw data remain excluded. Production analytics code unchanged. Final GitHub review and public visibility are user actions.
+
+---
+
+# Portfolio update — 2026-12-21
+
+**V1.0 RELEASE CANDIDATE — PUBLICATION BLOCKED.** User confirmed original personal/AI-assisted application code ownership; MIT LICENSE added with copyright holder Alessandro Montpetit (confirm desired copyright identifier before publication). User-supplied Hugging Face Parquet hashes documented and local hash-gated conversion script added. Exact RC1 CSV numerical equivalence, clean Windows execution, and upstream distribution terms still require verification. No raw data shipped. No production application modules changed.
+
+---
+
 # CURRENT RELEASE STATE — 2026-12-21
 
 **V1.0 RELEASE CANDIDATE — PUBLICATION BLOCKED** (GitHub preparation). Source baseline: uploaded V1.0 RC1 ZIP exclusively. User reports engineering validation and Windows acceptance previously completed, but this build has not independently verified Windows details.

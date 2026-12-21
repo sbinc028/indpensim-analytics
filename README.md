@@ -1,6 +1,6 @@
 # IndPenSim Analytics
 
-**V1.0 RELEASE CANDIDATE — PUBLICATION BLOCKED**  
+**V1.0 portfolio release candidate — pending final GitHub review**  
 A local, read-only Python analytics portfolio application for examining batches from the IndPenSim industrial-scale **simulated** penicillin fermentation benchmark. The authoritative dataset is public under CC BY 4.0, but the exact preprocessed RC1 CSV lineage remains unverified; **this repository ZIP contains no source CSVs or derived Parquet data.** See [data licensing and acquisition](docs/DATA_LICENSE_AND_ATTRIBUTION.md).
 
 ## What it demonstrates
@@ -28,8 +28,8 @@ A reproducible process-data pipeline, stable batch identities, source-traceable 
 Tested commands against filenames/entry points in RC1; **fresh Windows execution requires user verification**. Python **3.11+** and PowerShell:
 
 ```powershell
-git clone https://github.com/OWNER/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/sbinc028/indpensim-analytics.git
+cd indpensim-analytics
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -38,7 +38,13 @@ python -m pip install -e ".[dev]"
 
 Alternatively, download this ZIP, extract it, and use `cd` to enter the `indpensim-analytics` directory rather than running `git clone`.
 
-**Data prerequisite:** Place the matching, legally obtained `data/batches.csv` and `data/statistics.csv` in `data/` (neither file is shipped). The authoritative dataset is on [Mendeley Data](https://doi.org/10.17632/pdnjz7zz5x.1). Its raw download has **not** been proven to directly generate the exact required CSV format; full source mapping is a **release blocker**. Read [data preparation and checksums](docs/DATA_LICENSE_AND_ATTRIBUTION.md) first. Do not rename arbitrary Mendeley files and assume they match.
+**Data prerequisite (not bundled):** Obtain `batches.parquet` and `statistics.parquet` from the [IndPenSim folder of the Golden Batch Sentinel Data distribution](https://huggingface.co/datasets/foundation-models/golden-batch-sentinel-data/tree/main/indpensim). The files must match the SHA-256 hashes in `scripts/prepare_hf_data.py`. Put both in a separate local folder (e.g. `C:\IndPenSim-source`). Run:
+
+```powershell
+python scripts/prepare_hf_data.py --source C:\IndPenSim-source --destination data
+```
+
+The owner completed Windows conversion, ingestion and 105 regression tests successfully. Exact CSV byte identity with historical RC1 files is not claimed; run the existing validation, ingestion and regression suite below before relying on results. See [dataset provenance](docs/DATA_LICENSE_AND_ATTRIBUTION.md). Do not commit raw/converted data to Git.
 
 ```powershell
 python src/validate_data.py --batches data/batches.csv --statistics data/statistics.csv --output docs/validation_summary.json
@@ -67,9 +73,19 @@ See [independent validation](docs/ENGINEERING_VALIDATION_RC1.md) and [final veri
 
 The data are **simulator-generated**, not measured plant batches. PCA, similarity, relationships and hierarchical clustering are exploratory and **do not establish causality, batch quality, biological phase truth, validated monitoring, predictive capability or process optimization**. Feature scaling and complete-case selection affect results. Unverified and provisional engineering units are identified, not silently certified. Historical source-CSV mapping, ambiguous source fields, and unverified harvest quantities remain documented in [data validation](docs/DATA_VALIDATION.md), [unit audit](docs/UNIT_VALIDATION_V04.md) and [methods](docs/MULTIVARIATE_METHODS_V09.md).
 
-## Screenshots and portfolio use
+## Screenshots
 
-Screenshots have **not been supplied** in RC1. See [`docs/screenshots/README.md`](docs/screenshots/README.md) for an explicitly empty screenshot directory and expected captions; do not represent placeholders as captured evidence. Follow the seven-step [portfolio demo](docs/PORTFOLIO_DEMO.md) after a local UI run.
+Actual screenshots captured during local Windows acceptance (click to view full size):
+
+| Historian | Engineering KPIs | PCA |
+|---|---|---|
+| ![Batch Historian](docs/screenshots/batch-historian.webp) | ![Engineering KPIs](docs/screenshots/engineering-kpis.webp) | ![PCA](docs/screenshots/pca.webp) |
+
+| Similarity | Hierarchical clustering | Data Quality |
+|---|---|---|
+| ![Batch Similarity](docs/screenshots/batch-similarity.webp) | ![Hierarchical clustering](docs/screenshots/hierarchical-clustering.webp) | ![Data Quality](docs/screenshots/data-quality.webp) |
+
+See [portfolio demo](docs/PORTFOLIO_DEMO.md) for the recommended walkthrough.
 
 ## Source tree
 
@@ -87,6 +103,14 @@ PROJECT_STATE.md        version history and current publication status
 
 ## Source, license and citations
 
-Dataset: Stephen Goldrick (2019), *Data for: Modern day monitoring and control challenges outlined on an industrial-scale benchmark fermentation process*, DOI [10.17632/pdnjz7zz5x.1](https://doi.org/10.17632/pdnjz7zz5x.1), **CC BY 4.0** for the authoritative data deposit. Research article: Goldrick et al. (2019), *Computers & Chemical Engineering*, DOI [10.1016/j.compchemeng.2019.05.037](https://doi.org/10.1016/j.compchemeng.2019.05.037). Simulator software and third-party notebook have separate rights.
+**Original data:** Stephen Goldrick (2019), *Data for: Modern day monitoring and control challenges outlined on an industrial-scale benchmark fermentation process*, [Mendeley Data DOI 10.17632/pdnjz7zz5x.1](https://doi.org/10.17632/pdnjz7zz5x.1), CC BY 4.0. Associated article: Goldrick et al. (2019), [DOI 10.1016/j.compchemeng.2019.05.037](https://doi.org/10.1016/j.compchemeng.2019.05.037).
 
-**Application code license not yet granted.** MIT is recommended only after the rightful copyright holder supplies ownership and approval; see [license decision](docs/CODE_LICENSE_DECISION.md). A future MIT license for original project code would not sublicense third-party data or software. **Do not publish this candidate as an approved final release until the documented blockers are cleared.**
+**Data preparation distribution:** [Golden Batch Sentinel Data / IndPenSim (Hugging Face)](https://huggingface.co/datasets/foundation-models/golden-batch-sentinel-data/tree/main/indpensim). The two local Parquet inputs were SHA-256 matched to the expected source hashes, and the owner successfully prepared 113,935 batch rows and 100 statistics rows on Windows. Third-party distribution terms and source transformation details remain separately documented in [data attribution](docs/DATA_LICENSE_AND_ATTRIBUTION.md); source data are not bundled or sublicensed by this project.
+
+**Application code:** [MIT](LICENSE), for original project code only; third-party data and libraries retain their own licenses. Copyright © 2026 Alessandro Montpetit.
+
+## Windows acceptance evidence (owner-reported, 2026-12-21)
+
+The owner ran `python scripts/prepare_hf_data.py --source data`, then ingestion and `python -m pytest -q` in a fresh extracted folder with dependencies installed: **105 passed, 0 failed, 15 Pandas compatibility warnings**. The first run had two failures because ingestion output files had not yet been generated; after ingestion all 105 passed. Screenshots above show the application running on Windows. This evidence is user-reported; the current packaging environment did not independently execute the Windows session.
+
+The release candidate remains pending final GitHub content review and publication approval.

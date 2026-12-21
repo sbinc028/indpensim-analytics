@@ -1,3 +1,9 @@
+# Latest Windows acceptance update (2026-12-21)
+
+Owner reported a fresh extracted installation with dataset conversion, ingestion, and full regression suite: **105 passed, 0 failed, 15 Pandas compatibility warnings**. The initial 2 missing-output failures were resolved by running ingestion. Six actual Streamlit screenshots are included under `docs/screenshots/`. This supersedes the earlier outstanding Windows-test and screenshot checklist items below. Data are not bundled; SHA-256-gated preparation remains required. Remaining actions: confirm preferred MIT copyright identifier, inspect the final GitHub upload, and explicitly approve public visibility.
+
+---
+
 # V1.0 packaging verification — 2026-12-21
 
 **Status: V1.0 RELEASE CANDIDATE — PUBLICATION BLOCKED.** The supplied RC1 ZIP, not the separately attached older project state, is the sole baseline.

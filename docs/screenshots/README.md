@@ -1,5 +1,14 @@
-# Screenshots — capture required
+# Actual Windows application screenshots
 
-No UI screenshots were included in the supplied V1.0 RC1 baseline. This directory intentionally contains **instructions only**, not fabricated screenshots.
+Captured by the project owner on 2026-12-21 from the locally running Streamlit application. These are real application screenshots, not mockups.
 
-After opening the locally validated Streamlit app, capture these authentic views: `01-historian.png` (source traces/overlay), `02-kpis.png` (metric table/comparison), `03-pca.png` (score/loadings), `04-similarity.png` (nearest profiles), `05-clustering.png` (Ward dendrogram/heatmap), `06-profiles.png` (z-score and original feature values), `07-data-quality.png` (coverage/provenance). Annotate batch IDs/feature choices and record date/version in accompanying descriptions. Inspect for private desktop information before committing.
+| File | View |
+|---|---|
+| `batch-historian.webp` | Historian: batch-relative process traces |
+| `engineering-kpis.webp` | Engineering KPI comparison and fleet medians |
+| `pca.webp` | PCA scores, explained variance, loadings |
+| `batch-similarity.webp` | Standardized nearest-neighbor distances |
+| `hierarchical-clustering.webp` | Ward dendrogram and feature heatmap |
+| `data-quality.webp` | Feature eligibility, coverage and provenance |
+
+Screenshots illustrate exploratory analyses of simulated fermentation batches, not validated batch-quality conclusions.

@@ -41,3 +41,14 @@ The original project investigation (`docs/DATA_VALIDATION.md`) calls `data/batch
 5. Execute the documented validation and ingestion commands. The manifest records both source and output hashes; regenerated Parquet file hashes may change across compatible engine versions even if decoded numerical values are identical.
 
 **Publication blockers:** establish and document the exact CSV conversion and permission chain (or create and independently validate a new ingestion/preparation path from original licensed data); confirm original project code copyright holder's chosen license; perform a fresh clean-machine end-to-end test with legally obtainable data. None is silently considered complete.
+
+## Verified local Parquet identity and reproducible conversion (2026-12-21)
+
+User-provided Parquet files have these SHA-256 hashes:
+
+- `batches.parquet`: `704843412cdf370a54fb19c72f5bbeeeb7989195607930dee9a2eb062acfa124`
+- `statistics.parquet`: `e6df6081c6e500784a808fdf992334f020fb5355a0a3d6ac30a872be400ffe4c`
+
+Reported distribution: https://huggingface.co/datasets/foundation-models/golden-batch-sentinel-data/tree/main/indpensim . Earlier review reported matching upstream checksums; **this patch independently checked the uploaded local hashes, but did not re-fetch upstream files**. The third-party repository's declared CC BY 4.0 does not itself prove that its data conversion was authorized. Credit the original Mendeley dataset and the Hugging Face distributor; retain links and any notices from the distributor.
+
+Run `python scripts/prepare_hf_data.py --source <folder> --destination data` after obtaining the two Parquet files. Script checks the exact input hashes, converts without modifying the original Parquet files, and refuses to overwrite existing CSVs. The output CSV hashes and numerical equivalence to RC1 **have not been independently verified in this build environment** because PyArrow is unavailable. Validation and ingestion remain required. No raw data is shipped.
